@@ -1,2 +1,2 @@
-# caringcompaions
+# caringcompanions
 caringcompaions repo
